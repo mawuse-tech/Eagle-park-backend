@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Test coverage and temporary files
+coverage/
+.nyc_output/
+tmp/
+temp/
