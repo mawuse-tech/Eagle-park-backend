@@ -1,16 +1,17 @@
 # E-commerce Backend
 
-Phase 1 of an e-commerce platform backend. This project currently provides only a clean, working HTTP API foundation; business features and database integration will be added in later phases.
+Phase 1 of an e-commerce platform backend. This project provides a clean HTTP API foundation connected to MongoDB Atlas.
 
 ## Technology stack
 
 - Node.js with ES Modules
 - Express.js for the HTTP API
+- Mongoose for MongoDB Atlas connectivity
 - dotenv for environment variable loading
 - cors for Cross-Origin Resource Sharing
 - nodemon for automatic development-server restarts
 
-No database, authentication, or e-commerce feature dependencies are included yet.
+No authentication or e-commerce feature models are included yet.
 
 ## Project structure
 
@@ -18,6 +19,8 @@ No database, authentication, or e-commerce feature dependencies are included yet
 backend/
 ├── src/
 │   ├── controllers/
+│   ├── config/
+│   │   └── database.js
 │   ├── middleware/
 │   │   └── errorMiddleware.js
 │   ├── routes/
@@ -48,6 +51,8 @@ Node.js 18 or newer is required.
    ```bash
    cp .env.example .env
    ```
+
+   Set `MONGODB_URI` in `.env` to your MongoDB Atlas connection string. The application uses the `eagle_park_ecommerce` database.
 
 3. Start the development server with automatic restarts:
 
